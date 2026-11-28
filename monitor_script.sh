@@ -21,4 +21,14 @@ free -h
 
 
 echo -e "\n**********DISK SPACE********************"
-df -h 
+df -h
+
+
+# SHOWING RUNNIG PROCESSES AND UPTIME 
+
+echo -e "\n***********CURRENT RUNNIG PROCESSES******"
+ps 
+
+echo -e "\n***********SYSTEM UPTIME**************"
+uptime
+
